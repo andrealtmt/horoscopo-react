@@ -62,6 +62,17 @@ p {
   overflow: hidden;
 }
 
+.page::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.7), rgba(49, 46, 129, 0.55)), url('/src/assets/background.jpg') center/cover no-repeat;
+  opacity: 0.45;
+  filter: saturate(0.85);
+  pointer-events: none;
+  z-index: 0;
+}
+
 .page::after {
   content: '';
   position: absolute;
@@ -71,6 +82,11 @@ p {
   opacity: 0.6;
   filter: blur(40px);
   pointer-events: none;
+}
+
+.page > * {
+  position: relative;
+  z-index: 1;
 }
 
 .container {
@@ -313,3 +329,12 @@ p {
   color: var(--white);
   font-weight: 600;
 }
+
+
+
+
+
+
+
+
+

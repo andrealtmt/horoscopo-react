@@ -3,6 +3,7 @@ import "./App.css";
 import HoroscopeForm from "./components/HoroscopeForm";
 import HoroscopeResult from "./components/HoroscopeResult";
 import { dateToMD, getZodiac, buildDailyHoroscope } from "./components/zodiac";
+import ReloadPrompt from "./components/ReloadPrompt";
 
 export default function App() {
   const [name, setName] = useState("");
@@ -17,11 +18,12 @@ export default function App() {
 
   return (
     <div className="page">
+      <h1>🌠 Descubre lo que los astros dicen sobre ti 🌌</h1>
       <div className="container">
         <HoroscopeForm name={name} setName={setName} birth={birth} setBirth={setBirth} />
         <HoroscopeResult name={name} sign={sign} horoscope={horoscope} />
       </div>
-
+      <ReloadPrompt></ReloadPrompt>
       <footer className="footer">
         Hecho por Andy :)
       </footer>
